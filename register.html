@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar SIMPENAN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .bg-dot-pattern { 
+            background-image: radial-gradient(black 1px, transparent 1px); 
+            background-size: 20px 20px; 
+            background-color: #f8f8f8;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col md:flex-row">
+
+    <div class="md:w-5/12 bg-[#00ffaa] border-b-4 md:border-b-0 md:border-r-4 border-black p-12 flex flex-col justify-between">
+        <div>
+            <h1 class="text-6xl font-black italic uppercase tracking-tighter text-black mb-6">SIMPENAN.</h1>
+            <p class="text-xl font-bold text-black leading-tight max-w-sm">
+                Satu akun untuk semua solusi kesehatan tanaman kamu.
+            </p>
+        </div>
+        <div class="hidden md:block">
+            <p class="text-xs font-black uppercase">@ 2026 Sistem Informasi Penyakit Tanaman</p>
+        </div>
+    </div>
+
+    <div class="md:w-7/12 bg-dot-pattern flex items-center justify-center p-8">
+        <div class="relative w-full max-w-lg">
+            <div class="absolute inset-0 bg-black border-2 border-black translate-x-3 translate-y-3 z-0"></div>
+            
+            <div class="relative bg-white border-4 border-black p-10 z-10">
+                <h2 class="text-3xl font-black uppercase mb-8">BUAT AKUN BARU</h2>
+                
+                <form id="registerForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="md:col-span-2">
+                        <label class="text-xs font-black uppercase block mb-1">Nama Lengkap</label>
+                        <input type="text" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="ARDI">
+                    </div>
+                    <div>
+                        <label class="text-xs font-black uppercase block mb-1">Username</label>
+                        <input type="text" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="ARDI123">
+                    </div>
+                    <div>
+                        <label class="text-xs font-black uppercase block mb-1">Nomor HP</label>
+                        <input type="tel" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="08...">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="text-xs font-black uppercase block mb-1">Email Aktif</label>
+                        <input type="email" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="Email@gmail.com">
+                    </div>
+                    <div>
+                        <label class="text-xs font-black uppercase block mb-1">Password</label>
+                        <input type="password" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="••••••••">
+                    </div>
+                    <div>
+                        <label class="text-xs font-black uppercase block mb-1">Konfirmasi</label>
+                        <input type="password" required class="w-full bg-white border-2 border-black p-3 font-bold outline-none focus:bg-[#00ffaa] transition-colors" placeholder="••••••••">
+                    </div>
+
+                    <button type="submit" class="md:col-span-2 bg-black text-white py-4 mt-4 font-black uppercase text-lg border-2 border-black hover:bg-[#27ae60] hover:text-black transition-all active:translate-x-1 active:translate-y-1">
+                        DAFTAR SEKARANG
+                    </button>
+                </form>
+
+                <p class="mt-8 text-center text-xs font-bold uppercase">
+                    Sudah punya akun? <a href="login.html" class="bg-[#00ffaa] px-1 border border-black hover:bg-black hover:text-white transition-colors">Masuk di sini</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
